@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TallerMecanico", "TallerMecanico\TallerMecanico.csproj", "{01247AEC-CDB6-4908-8835-6484BCA98253}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01247AEC-CDB6-4908-8835-6484BCA98253}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01247AEC-CDB6-4908-8835-6484BCA98253}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01247AEC-CDB6-4908-8835-6484BCA98253}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01247AEC-CDB6-4908-8835-6484BCA98253}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A3E921D-9B5C-4394-8D41-2D6976A2E50A}
+	EndGlobalSection
+EndGlobal
